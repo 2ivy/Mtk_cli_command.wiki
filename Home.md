@@ -51,4 +51,4 @@
 |pcmcia(p):              |Pcmcia command
 |gfx:                    |Gfx command
 
-<span id="cd1">cd</span>
+<span id='cd1'>cd</span>
