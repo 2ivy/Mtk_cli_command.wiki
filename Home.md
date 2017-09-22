@@ -1,6 +1,6 @@
 
 本文列举的当前会遇到的所有cli命令（截止到2017-09-22），后续有更新请提示我，我会更新
-=====
+=======
 
 准备工作
 =====
@@ -19,49 +19,50 @@
 |[alias(a)](#alias)               |Add/Show current alias
 |[ls](#ls)                   |Recursive list all commands
 |[read(r)](#read)                |Memory read(word)
-|write(w):               |Memory write(word)
-|customer(cust):         |Get customer name
-|basic_(b):              |basic command
-|linuxmode(l):           |Turn on/off linux mode
-|mtktool(0):             |mtktool command
-|osd:                    |Osd driver
-|pmx:                   |pmx command
-|sif:                    |Sif command
-|pwm:                    |Pwm command
-|eeprom:                 |Eeprom command
-|nim:                    |Nim command
-|ir:                     |Ir command
-|rtc(rtc):               |RTC commands
-|aud:                    |Aud command
-|nptv(n):                |Nptv command
-|vdp:                    |Video plane command
-|prescale:               |Prescale cmd
-|fbm:                    |Frame buffer manager command
-|dbs:                    |Dbs command
-|tcon:                   |Tcon command
-|ptp:                    |PTP control command
-|dmx(d):                 |Demux commands
-|memtest:                |Memory test
-|cec:                    |HDMI CEC test
-|cbus:                   |HDMI CBUS test
-|pdwnc(pdwnc):           |PDWNC commands
-|gpio:                   |Gpio interface
-|tve:                    |Tve command
-|timeprofile:            |timeprofile test
-|bim:                    |BIM module test
-|pcmcia(p):              |Pcmcia command
-|gfx:                    |Gfx command
+|[write(w)](#writer)                 |Memory write(word)
+|[customer(cust)](#customer)           |Get customer name
+|[basic_(b)](#basic_)                |basic command
+|[linuxmode(l)](#linuxmode)             |Turn on/off linux mode
+|[mtktool(0)](#mtktool)               |mtktool command
+|[osd](#osd)                      |Osd driver
+|[pmx](#pmx)                     |pmx command
+|[sif](#sif)                      |Sif command
+|[pwm](#pwm)                      |Pwm command
+|[eeprom](#eeprom)                   |Eeprom command
+|[nim](#nim)                      |Nim command
+|[ir](#ir)                       |Ir command
+|[rtc(rtc)](#rct)                 |RTC commands
+|[aud](#aud)                      |Aud command
+|[nptv(n)](#nptv)                  |Nptv command
+|[vdp](#vdp)                      |Video plane command
+|[prescale](#prescale)                 |Prescale cmd
+|[fbm](#fbm)                      |Frame buffer manager command
+|[dbs](#dbs)                      |Dbs command
+|[tcon](#tcon)                     |Tcon command
+|[ptp](#ptp)                      |PTP control command
+|[dmx(d)](#dmx)                   |Demux commands
+|[memtest](#memtest)                  |Memory test
+|[cec](#cec)                      |HDMI CEC test
+|[cbus](#cbus)                     |HDMI CBUS test
+|[pdwnc(pdwnc)](#pdwnc)             |PDWNC commands
+|[gpio](#gpio)                     |Gpio interface
+|[tve](#tve)                      |Tve command
+|[timeprofile](#timeprofile)              |timeprofile test
+|[bim](#bim)                      |BIM module test
+|[pcmcia(p)](#pcmcia)                |Pcmcia command
+|[gfx](#gfx)                    |Gfx command
 
 命令用法解释
 =====
 <h4 id="cd1">cd</h4>
 
 使用 `cd` 命令用来打开每一层级的功能列表，可以看做是打开文件夹。
-
 <h4 id="do">do</h4>
 
 使用 `do` 命令用来再次输入前一次的命令。
-
 <h4 id="alias">alias</h4>
 
 使用 `alias` 用于对你常用的命令取别名。一般不常用，因为这个别名存储在本地设备，我们一般调试完一台机器就完了，频次不高，没有设置别名的需求。
+<h4 id="pmx">pmx</h4>
+
+使用 `pmx` 命令用来修改屏参，PQ相关的参数。
