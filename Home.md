@@ -1,8 +1,12 @@
+
 ####本文列举的当前会遇到的所有cli命令（截止到2017-09-22），后续有更新请提示我，我会更新
+
 ---
 
 ####准备工作
+
 ---
+
 使用 `su` 或者`su7411`命令开启权限(千万不能重复使用，会导致无法开启su权限)，然后输入`cli`进入cli命令界面，再次输入`b.scm 0 mtkcli`获取最高权限。
 出现如下的提示说明你权限获取正确了~
 
@@ -13,11 +17,11 @@
 
 |命令|简要解释|
 |:------|:--------------------|
-|[cd](#cd1)                     |Change current directory
-|do:                     |Repeat command
-|alias(a):               |Add/Show current alias
-|ls:                     |Recursive list all commands
-|read(r):                |Memory read(word)
+|[cd](#cd)                     |Change current directory
+|[do](#do)                     |Repeat command
+|[alias(a)](#alias)               |Add/Show current alias
+|[ls](#ls)                   |Recursive list all commands
+|[read(r)](#read)                |Memory read(word)
 |write(w):               |Memory write(word)
 |customer(cust):         |Get customer name
 |basic_(b):              |basic command
@@ -51,4 +55,14 @@
 |pcmcia(p):              |Pcmcia command
 |gfx:                    |Gfx command
 
-<span id='cd1'>cd</span>
+<h4 id='cd1'>cd</h4>
+---
+`cd`命令用来打开每一层级的功能列表，可以看做是打开文件夹。
+
+<h4 id="do">do</h4>
+---
+`do`命令用来再次输入前一次的命令。
+
+<h4 id="alias">alias</h4>
+---
+`alias`用于对你常用的命令取别名。一般不常用，因为这个别名存储在本地设备，我们一般调试完一台机器就完了，频次不高，没有设置别名的需求。
