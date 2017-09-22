@@ -10,9 +10,10 @@
     Set system cli mode : 0
 
 ####根目录页
+
 |命令|简要解释|
 |:------:|:--------------------:|
-|[cd](#1-1)                     |Change current directory
+|[cd](#1_1)                     |Change current directory
 |do:                     |Repeat command
 |alias(a):               |Add/Show current alias
 |ls:                     |Recursive list all commands
@@ -50,4 +51,4 @@
 |pcmcia(p):              |Pcmcia command
 |gfx:                    |Gfx command
 
-<span id="1-1">####cd</span>
+<span id="1_1">cd</span>
