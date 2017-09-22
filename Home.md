@@ -4,7 +4,7 @@
 
 准备工作
 =====
-使用 `su` 或者 `su7411` 命令开启权限(千万不能重复使用，会导致无法开启su权限)，然后输入 `cli` 进入cli命令界面，再次输入 `b.scm 0 mtkcli` 获取最高权限。
+使用 `su` 或者 `su7411` 命令开启权限(**千万不能重复使用，会导致无法开启su权限**)，然后输入 `cli` 进入cli命令界面，再次输入 `b.scm 0 mtkcli` 获取最高权限。
 出现如下的提示说明你权限获取正确了~
 
     DTV>b.scm 0 mtkcli
@@ -52,9 +52,9 @@
 |[pcmcia(p)](#pcmcia)                |Pcmcia command
 |[gfx](#gfx)                    |Gfx command
 
-命令用法解释
+第一级别命令用法解释
 =====
-<h4 id="cd1">cd</h4>
+<h4 id="cd">cd</h4>
 
 使用 `cd` 命令用来打开每一层级的功能列表，可以看做是打开文件夹。
 <h4 id="do">do</h4>
@@ -65,4 +65,32 @@
 使用 `alias` 用于对你常用的命令取别名。一般不常用，因为这个别名存储在本地设备，我们一般调试完一台机器就完了，频次不高，没有设置别名的需求。
 <h4 id="pmx">pmx</h4>
 
-使用 `pmx` 命令用来修改屏参，PQ相关的参数。
+使用 `pmx` 命令用来修改屏参，PQ相关的参数。[详见](#pmx2)
+第二级别命令用法解释
+=====
+<h4 id="pmx2">DTV.pmx</h4>
+
+|命令|命令解释|
+|:---------|:----------|
+|init(i):                |init
+|enable(e):              |enable/disable LVDS
+|pattern(p):             |enable/disable test pattern
+|pat chg(pc):            |enable/disable test multi pattern
+|SetCustFRC(scf):        |Set Out Frame Rate
+|OSTG in pattern(ostgpt):|ostg paten
+|list(l):                |show panel list
+|query(q):               |dump pmx(scpos) info
+|set(s):                 |set parameter
+|post scaler(ps):        |set parameter
+|diag(d):                |verify hardware
+|od(od):                 |od parameters
+|vopll(vopll):           |vopll parameters
+|dvopll(dvopll):         |dvopll parameters
+|if(if):                 |lvds interface parameters
+|intr(intr):             |interrupt
+|uhd(u):                 |uhd
+|pll(pll):               |pll check
+|debug_on(d_on):         |PMX.d_on
+|debug_off(d_off):       |PMX.d_off
+|debug_level(d_l):       |PMX.d_l
+
